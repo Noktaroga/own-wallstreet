@@ -27,8 +27,8 @@ jobs:
       - name: Run OpenCode
         uses: anomalyco/opencode/github@latest
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ZEN_API_KEY: ${{ secrets.ZEN_API_KEY }}
         with:
-          model: anthropic/claude-sonnet-4-20250514
+          model: zen/opencode
           # share: true
           # github_token: ${{ secrets.GITHUB_TOKEN }}
